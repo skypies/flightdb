@@ -1,15 +1,15 @@
 module github.com/skypies/flightdb
 
-go 1.26.0
+go 1.27.5
 
 require (
 	cloud.google.com/go/bigquery v1.87.0
 	cloud.google.com/go/storage v1.72.0
 	github.com/jung-kurt/gofpdf v1.16.2
 	github.com/paulmach/go.geo v0.0.0-20180829195134-22b514266d33
-	github.com/skypies/adsb v0.1.0
-	github.com/skypies/geo v0.0.0-20180901233721-9d4f211f3066
-	github.com/skypies/pi v0.1.3
+	github.com/skypies/adsb v0.1.1
+	github.com/skypies/geo v0.1.0
+	github.com/skypies/pi v0.1.4
 	github.com/skypies/util v0.1.35
 	google.golang.org/api v0.319.0
 	google.golang.org/grpc v1.86.0
